@@ -10,7 +10,17 @@
 
 - Minecraft Java 26.3, Java 25.
 - Fabric Loader 0.19+ и совместимый Fabric API.
-- **Dream Displays 1.10.10-jw.1** (отдельная модифицированная зависимость; обычная 1.10.10 не подходит). Для тестирования без этой зависимости сборка не запустится. Информацию о получении JW.1 см. в описании релиза.
+- **Dream Displays 1.10.10-jw.1** — отдельная модифицированная сборка Dream Displays, необходимая для MoonCinema Alpha 5.2. Обычная версия 1.10.10 не является заменой.
+
+## Скачать моды
+
+| Мод | Где получить |
+| --- | --- |
+| MoonCinema Alpha 5.2 | [Скачать JAR](https://github.com/mymoonx/mooncinema/releases/download/v0.6.0-alpha.5.2/MoonCinema-0.6.0-alpha5.2-JW.1.jar) |
+| Dream Displays 1.10.10-jw.1 (Fabric 26.3) | Получить у автора или распространителя сборки JW.1. Подтверждённая публичная ссылка пока отсутствует. |
+| Оригинальный Dream Displays | [GitHub](https://github.com/arnodoelinger/dreamdisplays) · [Modrinth](https://modrinth.com/mod/dreamdisplays) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreamdisplays) |
+
+**Важно:** для текущего тестирования нужны первые два мода. Ссылки на оригинальный проект приведены для ознакомления с ним и его исходным кодом. JW.1 не входит в релиз MoonCinema; соответствующие исходники этой модифицированной сборки пока не подтверждены.
 
 ## Установка и запуск
 
@@ -37,4 +47,4 @@
 
 Откройте Issues, укажите версию Minecraft и мода, способ подключения, шаги воспроизведения и результат. Прикрепите скриншоты и очищенные от секретов фрагменты `latest.log` обоих клиентов при сетевой ошибке.
 
-Автор MoonCinema: **mymoon_x**. Dream Displays — отдельный проект [его авторов](https://github.com/arnodoelinger/dreamdisplays), LGPL-3.0.
+Автор MoonCinema: **mymoon_x**. MoonCinema — отдельное дополнение к Dream Displays, не официальный релиз этого проекта. Оригинальный Dream Displays разработан arnodoelinger и соавторами и распространяется по [LGPL-3.0](https://github.com/arnodoelinger/dreamdisplays/blob/main/LICENSE).
