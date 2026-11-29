@@ -4,25 +4,22 @@
 
 **Текущая версия:** 0.6.0 Alpha 5.2 — экспериментальная сборка.
 
-[Скачать Alpha 5.2](https://github.com/mymoonx/mooncinema/releases/tag/v0.6.0-alpha.5.2) · [Сообщить об ошибке](https://github.com/mymoonx/mooncinema/issues/new)
+## Скачать и установить
 
-## Требования
+**Скачайте оба мода для Minecraft Java 26.3 (Fabric):**
 
-- Minecraft Java 26.3, Java 25.
-- Fabric Loader 0.19+ и совместимый Fabric API.
-- **Dream Displays 1.10.10-jw.1** — отдельная модифицированная сборка Dream Displays, необходимая для MoonCinema Alpha 5.2. Обычная версия 1.10.10 не является заменой.
-
-## Скачать моды
-
-| Мод | Где получить |
+| Мод | Загрузка |
 | --- | --- |
-| MoonCinema Alpha 5.2 | [Скачать JAR](https://github.com/mymoonx/mooncinema/releases/download/v0.6.0-alpha.5.2/MoonCinema-0.6.0-alpha5.2-JW.1.jar) |
-| Dream Displays 1.10.10-jw.1 (Fabric 26.3), сборка Вковского | [Скачать на eblo.id](https://eblo.id/RRt1EKX) |
-| Оригинальный Dream Displays | [GitHub](https://github.com/arnodoelinger/dreamdisplays) · [Modrinth](https://modrinth.com/mod/dreamdisplays) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreamdisplays) |
+| **MoonCinema Alpha 5.2** | **[Скачать JAR](https://github.com/mymoonx/mooncinema/releases/download/v0.6.0-alpha.5.2/MoonCinema-0.6.0-alpha5.2-JW.1.jar)** |
+| **Dream Displays 1.10.10-jw.1** — сборка Вковского | **[Скачать архив на eblo.id](https://eblo.id/RRt1EKX)** |
 
-**Важно:** для текущего тестирования нужны первые два мода. Ссылки на оригинальный проект приведены для ознакомления с ним и его исходным кодом. JW.1 распространяется отдельно по ссылке выше и не входит в релиз MoonCinema.
+Распакуйте архив Dream Displays и перенесите оба JAR-файла в папку `mods`. В игре нажмите **F8**.
 
-## Установка и запуск
+Требования: Minecraft Java 26.3, Java 25, Fabric Loader 0.19+ и совместимый Fabric API. Нужна именно сборка JW.1, а не обычная версия Dream Displays. JW.1 распространяется отдельно по ссылке выше.
+
+[Описание релиза](https://github.com/mymoonx/mooncinema/releases/tag/v0.6.0-alpha.5.2) · [Сообщить об ошибке](https://github.com/mymoonx/mooncinema/issues/new)
+
+## Первый запуск
 
 1. Скачайте MoonCinema и Dream Displays JW.1 по ссылкам выше. Распакуйте архив JW.1 и поместите оба JAR-файла в папку `mods` каждого клиента. Удалите предыдущие версии этих двух модов, не удаляя настройки.
 2. Зайдите в мир или на сервер и нажмите **F8**. Резервная команда — `/mooncinema menu`.
@@ -47,4 +44,4 @@
 
 Откройте Issues, укажите версию Minecraft и мода, способ подключения, шаги воспроизведения и результат. Прикрепите скриншоты и очищенные от секретов фрагменты `latest.log` обоих клиентов при сетевой ошибке.
 
-Автор MoonCinema: **mymoon_x**. MoonCinema — отдельное дополнение к Dream Displays, не официальный релиз этого проекта. Оригинальный Dream Displays разработан arnodoelinger и соавторами и распространяется по [LGPL-3.0](https://github.com/arnodoelinger/dreamdisplays/blob/main/LICENSE).
+Автор MoonCinema: **mymoon_x**. MoonCinema — отдельное дополнение к Dream Displays, не официальный релиз этого проекта. Оригинальный Dream Displays разработан arnodoelinger и соавторами и распространяется по [LGPL-3.0](https://github.com/arnodoelinger/dreamdisplays/blob/main/LICENSE). Страница оригинального проекта: [GitHub](https://github.com/arnodoelinger/dreamdisplays) · [Modrinth](https://modrinth.com/mod/dreamdisplays) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dreamdisplays).
