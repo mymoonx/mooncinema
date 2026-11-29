@@ -11,7 +11,7 @@
 | Мод | Загрузка |
 | --- | --- |
 | **MoonCinema Alpha 5.2** | **[Скачать JAR](https://github.com/mymoonx/mooncinema/releases/download/v0.6.0-alpha.5.2/MoonCinema-0.6.0-alpha5.2-JW.1.jar)** |
-| **Dream Displays 1.10.10-jw.1** — сборка Вковского | **[Скачать архив на eblo.id](https://eblo.id/RRt1EKX)** |
+| **Dream Displays 1.10.10-jw.1** — сборка vokky | **[Скачать архив на eblo.id](https://eblo.id/RRt1EKX)** |
 
 Распакуйте архив Dream Displays и перенесите оба JAR-файла в папку `mods`. В игре нажмите **F8**.
 
