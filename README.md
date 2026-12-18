@@ -5,10 +5,10 @@
 <p align="center">
   <strong><a href="https://github.com/mymoonx/mooncinema/releases/download/v6.6.9/MoonCinema-6.6.9-Fabric-26.3.jar">Скачать мод 6.6.9</a></strong>
   &nbsp; · &nbsp; <a href="https://github.com/mymoonx/mooncinema/releases/tag/v6.6.9">Все файлы релиза</a>
-  &nbsp; · &nbsp; <a href="GALLERY.md">Галерея</a>
+  &nbsp; · &nbsp; <a href="https://mymoonx.github.io/mooncinema/">Галерея</a>
 </p>
 
-[![Кинозал MoonCinema в мире Minecraft](screenshots/6.6.9/thumbs/cinema.webp)](screenshots/6.6.9/cinema.png)
+[![Кинозал MoonCinema в мире Minecraft](screenshots/6.6.9/thumbs/cinema.webp)](https://raw.githubusercontent.com/mymoonx/mooncinema/main/screenshots/6.6.9/cinema.png)
 
 Смотрите ролики YouTube и Shorts, прямые эфиры Twitch и аниме с выбором озвучки. Поддерживаются публичные ссылки на VK Видео и файлы с компьютера.
 
@@ -16,11 +16,11 @@
 
 | Сеанс с друзьями | Чат Twitch |
 | :---: | :---: |
-| [![Сеанс с двумя участниками](screenshots/6.6.9/thumbs/session-host.webp)](screenshots/6.6.9/session-host.png) | [![Эфир Twitch с открытым чатом](screenshots/6.6.9/thumbs/twitch-chat.webp)](screenshots/6.6.9/twitch-chat.png) |
+| [![Сеанс с двумя участниками](screenshots/6.6.9/thumbs/session-host.webp)](https://raw.githubusercontent.com/mymoonx/mooncinema/main/screenshots/6.6.9/session-host.png) | [![Эфир Twitch с открытым чатом](screenshots/6.6.9/thumbs/twitch-chat.webp)](https://raw.githubusercontent.com/mymoonx/mooncinema/main/screenshots/6.6.9/twitch-chat.png) |
 | **Выбор серии** | **Мини-плеер** |
-| [![Выбор серии в плеере](screenshots/6.6.9/thumbs/anime-episodes.webp)](screenshots/6.6.9/anime-episodes.png) | [![Видео поверх каталога](screenshots/6.6.9/thumbs/mini-player.webp)](screenshots/6.6.9/mini-player.png) |
+| [![Выбор серии в плеере](screenshots/6.6.9/thumbs/anime-episodes.webp)](https://raw.githubusercontent.com/mymoonx/mooncinema/main/screenshots/6.6.9/anime-episodes.png) | [![Видео поверх каталога](screenshots/6.6.9/thumbs/mini-player.webp)](https://raw.githubusercontent.com/mymoonx/mooncinema/main/screenshots/6.6.9/mini-player.png) |
 
-[Посмотреть все 33 скриншота →](GALLERY.md)
+[Посмотреть все 33 скриншота →](https://mymoonx.github.io/mooncinema/)
 
 ## Как начать
 
